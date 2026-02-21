@@ -1,0 +1,5 @@
+OUTPUT=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_boundary_sweep.csv
+OUTPUT_SUMMARY=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_boundary_sweep_summary.csv
+APE_MIN_CASE=start_offset=3, end_offset=-2, from=2025-02-25, to=2026-02-12, ape=120.70405440879954, ratio=-119.70405440879954
+RATIO_MIN_CASE=start_offset=3, end_offset=-2, from=2025-02-25, to=2026-02-12, ape=120.70405440879954, ratio=-119.70405440879954
+IMPROVEMENT_VS_0_0_PCT=38.42396765157868

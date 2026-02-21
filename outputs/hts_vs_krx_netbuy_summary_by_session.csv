@@ -1,0 +1,3 @@
+﻿session_type,include_afterhours_requested,session_split_supported,top_n,from_date,to_date,foreign_mape_pct,inst_b_mape_pct,sum_b_mape_pct
+regular_only,False,False,20,20250220,20260219,1019.0326259401108,58.37134566232002,33.45048358328019
+regular_plus_afterhours_requested_not_supported,True,False,20,20250220,20260219,1019.0326259401107,58.37134566232002,33.45048358328019

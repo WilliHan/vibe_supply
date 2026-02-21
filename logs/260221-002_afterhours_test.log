@@ -1,0 +1,28 @@
+[260221-002] regular_only run
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MAPE_PCT=1019.032626
+INST_B_MAPE_PCT=58.371346
+SUM_B_MAPE_PCT=33.450484
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_summary_by_session.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_session_comparison.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only.csv
+[260221-002] include_afterhours run
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_plus_afterhours_requested_not_supported
+AFTERHOURS_REQUESTED=True
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MAPE_PCT=1019.032626
+INST_B_MAPE_PCT=58.371346
+SUM_B_MAPE_PCT=33.450484
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_plus_afterhours_requested_not_supported.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_summary_by_session.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_session_comparison.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_plus_afterhours_requested_not_supported.csv

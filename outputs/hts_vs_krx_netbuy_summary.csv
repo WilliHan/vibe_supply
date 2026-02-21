@@ -1,0 +1,7 @@
+﻿metric,value
+top_n,20
+from_date,20250220
+to_date,20260219
+inst_a_mape_pct,92.69711543453056
+inst_b_mape_pct,58.37134566232002
+selected_version,B(exclude_pension)

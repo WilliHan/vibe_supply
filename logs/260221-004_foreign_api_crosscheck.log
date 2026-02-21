@@ -1,0 +1,6 @@
+CROSSCHECK_RECOMMENDED_PATH=A
+CROSSCHECK_SIGN_MATCH_RATE=90.000000
+CROSSCHECK_MEDIAN_RATIO=0.948518
+CROSSCHECK_MAE=215141353.950000
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_foreign_api_crosscheck_top20.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_foreign_api_crosscheck_summary.csv

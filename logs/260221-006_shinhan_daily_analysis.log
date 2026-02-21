@@ -1,0 +1,14 @@
+TICKER=055550
+PERIOD=20250220~20260219
+FOREIGN_COL=외국인
+FINAL_CUMULATIVE=-314253948570.0
+TURNING_POINTS_COUNT=108
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_foreign_daily_breakdown.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_foreign_spike_days.csv
+TOP_SPIKES
+      date  daily_netbuy  cumulative_netbuy  abs_daily_netbuy  pct_of_final_total  abs_pct_of_final_total
+2026-02-19  -51006703200      -314253948570       51006703200           16.231046               16.231046
+2025-12-11   49486396850      -574207916620       49486396850          -15.747263               15.747263
+2026-01-27   49131135100      -338112311170       49131135100          -15.634214               15.634214
+2025-07-09  -45825374050      -274125883570       45825374050           14.582275               14.582275
+2026-01-20   43754230600      -433867558670       43754230600          -13.923208               13.923208

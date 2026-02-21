@@ -1,0 +1,14 @@
+OUTPUT_FOREIGN=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_investor_column_match_foreign.csv
+OUTPUT_INSTITUTION=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_investor_column_match_institution.csv
+HTS_FOREIGN=1611357
+HTS_INSTITUTION=675163260
+FOREIGN_TOP3
+ candidate  krx_value_thousand_round  hts_value_thousand_round     diff     ratio      ape  sign_match
+        전체                         0                   1611357 -1611357  0.000000 1.000000           0
+     기타외국인                    -26824                   1611357 -1638181 -0.016647 1.016647           0
+기타외국인_only                    -26824                   1611357 -1638181 -0.016647 1.016647           0
+INSTITUTION_TOP3
+candidate  krx_value_thousand_round  hts_value_thousand_round       diff    ratio      ape  sign_match
+ 기관합+기타법인                 887773460                 675163260  212610200 1.314902 0.314902           1
+     기타금융                  16827116                 675163260 -658336144 0.024923 0.975077           1
+       전체                         0                 675163260 -675163260 0.000000 1.000000           0

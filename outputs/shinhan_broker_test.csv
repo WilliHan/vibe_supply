@@ -1,0 +1,13 @@
+﻿source,value_thousand_round,ratio_to_hts,ape,detail,bld,ticker,from_date,to_date,probe_bld,probe_status
+hts,1611357.0,1.0,0.0,baseline,,055550,20250220,20260219,,
+pykrx_foreign,-314253949.0,-195.02441048135205,196.02441048135205,"get_market_trading_value_by_date(detail=True, 외국인)",,055550,20250220,20260219,,
+krx_broker_foreign,,,,broker_bld_not_found_or_no_broker_columns,,055550,20250220,20260219,,
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02304,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02305,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02306,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02501,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02502,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02503,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02601,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02602,no_output
+probe,,,,,,055550,20250220,20260219,dbms/MDC/STAT/standard/MDCSTAT02603,no_output

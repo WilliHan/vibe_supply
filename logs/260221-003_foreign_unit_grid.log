@@ -1,0 +1,110 @@
+[260221-003] foreign/unit grid start
+[RUN] foreign_mode=foreign_only unit_mode=won
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_only
+UNIT_MODE=won
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0326259401107
+FOREIGN_MAPE_EXCL=1019.0326259401107
+FOREIGN_MAE=216449001314.5
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_only_won.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_only_won.csv
+[RUN] foreign_mode=foreign_only unit_mode=thousand_floor
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_only
+UNIT_MODE=thousand_floor
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0326272127708
+FOREIGN_MAPE_EXCL=1019.0326272127708
+FOREIGN_MAE=216449001.3
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_only_thousand_floor.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_only_thousand_floor.csv
+[RUN] foreign_mode=foreign_only unit_mode=thousand_round
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_only
+UNIT_MODE=thousand_round
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0326272998984
+FOREIGN_MAPE_EXCL=1019.0326272998984
+FOREIGN_MAE=216449001.45
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_only_thousand_round.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_only_thousand_round.csv
+[RUN] foreign_mode=foreign_plus_other unit_mode=won
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_plus_other
+UNIT_MODE=won
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0662955993881
+FOREIGN_MAPE_EXCL=1019.0662955993881
+FOREIGN_MAE=215141353923.5
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_plus_other_won.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_plus_other_won.csv
+[RUN] foreign_mode=foreign_plus_other unit_mode=thousand_floor
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_plus_other
+UNIT_MODE=thousand_floor
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0662975534931
+FOREIGN_MAPE_EXCL=1019.0662975534931
+FOREIGN_MAE=215141354.0
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_plus_other_thousand_floor.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_plus_other_thousand_floor.csv
+[RUN] foreign_mode=foreign_plus_other unit_mode=thousand_round
+INPUT=/mnt/d/DATA/VibeCoding/projects/sugup-cld/logs/순매수금액(250220_1y).xlsx
+TOP_N=20 PERIOD=20250220~20260219
+SESSION_TYPE=regular_only
+AFTERHOURS_REQUESTED=False
+SESSION_SPLIT_SUPPORTED=False
+FOREIGN_MODE=foreign_plus_other
+UNIT_MODE=thousand_round
+MAPE_EPS_WON=1000000.0
+FOREIGN_MAPE=1019.0662944378981
+FOREIGN_MAPE_EXCL=1019.0662944378981
+FOREIGN_MAE=215141353.95
+FOREIGN_SIGN_MATCH=90.0
+FOREIGN_EXCLUDED_COUNT=0
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_netbuy_compare_top20_regular_only_foreign_plus_other_thousand_round.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_vs_krx_mape_foreign_unit_grid.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_top20_ticker_mapping.csv
+WROTE=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/pykrx_investor_columns_by_ticker_regular_only_foreign_plus_other_thousand_round.csv
+[260221-003] foreign/unit grid end

@@ -1,0 +1,13 @@
+SELECTED_PATH=A
+OUTPUT=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/hts_foreign_error_decomposition_top20.csv
+MAPE=1019.066294
+TOP3_CONTRIBUTION_PCT=97.512402
+TOP5_APE
+ ticker      name        APE       ratio  mape_contribution_pct
+  55550      신한지주 196.041057 -195.041057              96.186606
+ 141080    리가켐바이오   1.367679    2.367679               0.671045
+  34020   두산에너빌리티   1.334469   -0.334469               0.654751
+  12450 한화에어로스페이스   0.828988    1.828988               0.406739
+  66570      LG전자   0.617681    0.382319               0.303062
+SMALL_OR_ZERO_HTS
+(none)

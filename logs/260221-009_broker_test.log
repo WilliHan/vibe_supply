@@ -1,0 +1,6 @@
+OUTPUT=/mnt/d/DATA/VibeCoding/projects/vibe_supply/outputs/shinhan_broker_test.csv
+HTS=1611357
+PYKRX=-314253949 ratio=-195.02441048135205 ape=196.02441048135205
+BROKER=nan ratio=nan ape=nan detail=broker_bld_not_found_or_no_broker_columns
+RATIO_IMPROVED=False
+IMPROVEMENT_PCT=nan
